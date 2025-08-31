@@ -1,0 +1,19 @@
+{
+  "name": "luxia-bot-landing2",
+  "version": "1.0.0",
+  "description": "Luxia Bot landing with production-ready Docker setup",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "mkdir -p dist && cp index.html styles.css script.js config.js dist/",
+    "test": "node -e \"console.log('No tests')\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.3.2",
+    "pg": "^8.11.1"
+  }
+}
